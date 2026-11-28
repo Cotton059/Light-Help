@@ -1,0 +1,33 @@
+📌簡介：
+本期教學帶大家以不到 1 美元的成本，在 Spaceship 註冊專屬個人域名並免費託管至 Cloudflare。透過支援支付寶與免費隱私保護的 Spaceship 避坑下單，再將 DNS 無縫接入 Cloudflare，無論用於遠端 NAS、軟路由、專屬信箱還是微服務搭建，都能徹底告別不穩定的免費域名。
+
+📌Description:
+In this tutorial, I show you how to register a personal domain for under $1 on Spaceship and host it on Cloudflare for free. With Alipay support, free WHOIS privacy, and seamless Cloudflare DNS integration, you can reliably power your home NAS, soft router, custom email, or microservices without relying on unstable free domains.
+----------------------------------------
+
+▶教學影片網址：
+Tutorial Video:
+Youtube:
+（待補充）
+bilibili:
+（待補充）
+
+----------------------------------------
+
+⬇️Spaceship 域名註冊 (Namecheap 旗下高性價比域名平台 - 支援支付寶與免費隱私保護)
+Spaceship Domain Registration (Affordable Registrar by Namecheap with Free WHOIS Privacy)
+https://www.spaceship.com/
+
+⬇️Spaceship 域名管理 (快速修改自訂 DNS 伺服器與關閉自動續費)
+Spaceship Domain Manager (Quickly Configure Custom Nameservers & Renewal Settings)
+https://www.spaceship.com/zh/application/domain-list-application/
+
+⬇️Cloudflare 官網 (免費託管域名 DNS、開啟 CDN 加速與企業級安全防護)
+Cloudflare Official Dashboard (Free DNS Hosting, Global CDN & Security Protection)
+https://dash.cloudflare.com/
+
+----------------------------------------
+
+💡如果您對其他教學感興趣，可一鍵打包所有已更新的教學資料。
+If you are interested in other tutorials, you can download all updated tutorial materials with a single click.
+https://mypikpak.com/s/VP3FbOWSetF32396Hp3UFv6Eo2

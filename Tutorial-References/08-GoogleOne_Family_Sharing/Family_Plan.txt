@@ -1,0 +1,310 @@
+========================================
+1. 繁體中文 (Traditional Chinese)
+========================================
+
+📌簡介：
+
+本方案介紹 Google 家庭組共享 Google AI Pro（Gemini）的完整拼車流程，涵蓋家庭組建立、成員邀請、付款方式、費用分攤、每月續費、成員退出、臨時補位及突發情況處理。
+
+由一名家庭管理員統一購買及管理訂閱，其他成員使用自己的 Google 帳號加入，共同分攤訂閱費用。最多支援 6 人（包含家庭管理員），讓每位成員都能使用符合共享條件的 AI 訂閱權益。
+
+本方案採用月度預付、公開帳單、按實際人數分攤的方式，確保費用透明、權責清晰，避免後續發生付款與退出爭議。
+
+----------------------------------------
+
+▶核心操作步驟 (Google AI Pro 家庭組共享)：
+
+1. **確認加入資格：**
+   確認所有成員使用個人 Google 帳號，並符合 Google 家庭組的年齡、國家／地區及家庭組切換限制。家庭管理員必須達到所在地法定成年年齡。
+
+2. **確認付款地區：**
+   所有成員應確認 Google Play 國家／地區及 Google 付款資料符合自己的實際居住與付款情況，且與家庭管理員符合 Google 的地區要求。如確實搬遷至其他國家／地區，應按照 Google 官方流程建立新的付款資料，不得使用虛構地址或不實帳單資料。
+
+3. **購買 Google AI Pro：**
+   由家庭管理員使用自己的 Google 帳號購買 Google AI Pro，並確認訂閱成功及實際扣款金額。
+
+4. **建立家庭組：**
+   家庭管理員進入 Google 家庭組管理頁面，建立家庭組並開啟符合條件的家庭共享功能。
+
+5. **邀請家庭成員：**
+   管理員收取成員的 Google 帳號郵箱，確認資格及首期費用到帳後，發送正式家庭組邀請。
+
+6. **接受邀請及確認權益：**
+   成員使用自己的 Google 帳號接受邀請，加入後自行確認 Gemini 及其他可共享權益是否正常顯示。
+
+7. **每月付款及續費：**
+   管理員公布 Google 實際帳單，成員按照當期參與人數均攤費用。每期提前收款，管理員統一向 Google 付款。
+
+----------------------------------------
+
+▶費用分攤及付款規則：
+
+1. **誰負責付款：**
+   由家庭管理員使用自己的付款方式直接向 Google 支付訂閱費用。
+
+2. **如何分攤：**
+   Google 實際帳單總額 ÷ 當期參與分攤總人數 = 每人應付金額。
+
+3. **管理員是否付費：**
+   管理員同樣佔用一個名額，必須與其他成員共同分攤費用。
+
+4. **付款時間：**
+   - D-7：管理員公布下一期帳單及續費日期。
+   - D-5：成員確認是否繼續參與。
+   - D-3：完成下一期費用支付。
+   - D-1：管理員核對收款。
+   - D 日：Google 自動續費。
+
+5. **付款逾期：**
+   逾期後先提醒一次，並提供最多 24 小時的寬限時間。仍未付款者，可在下一期開始前移出家庭組。
+
+6. **價格調整：**
+   Google 如調整訂閱價格，管理員必須提前通知所有成員，重新計算分攤費用。不同意新價格的成員可以選擇退出。
+
+----------------------------------------
+
+▶退出及臨時補位規則：
+
+1. **正常退出：**
+   成員應至少提前 5 天通知管理員，當期已支付費用原則上不退還，下一期停止收費。
+
+2. **已續費後退出：**
+   當期已開始的訂閱原則上不退款。如有新成員成功補位，可按照剩餘服務天數結算退款。
+
+3. **臨時補人：**
+   出現空位後，管理員可以招募新成員。新成員必須先確認加入資格、接受本方案並完成付款，才可以加入。
+
+4. **中途補位：**
+   新成員需要按照剩餘天數支付費用，計算方式為：
+   當期人均月費 × 剩餘天數 ÷ 當期總天數。
+
+5. **原成員退款：**
+   新成員付款成功後，原成員可以按照新成員實際支付的未使用期間費用獲得相應退款。同一席位不得重複收費。
+
+6. **管理員停止訂閱：**
+   管理員應盡可能提前 30 天通知所有成員，停止收取下一期費用，並結算尚未提供服務的預付款。
+
+7. **管理員不能繼續管理：**
+   家庭管理員不能像普通成員一樣直接退出家庭組，因此必須提前安排訂閱終止及家庭組後續處理，不得擅自將管理責任轉嫁給其他成員。
+
+----------------------------------------
+
+▶權益及使用注意事項：
+
+1. 家庭組最多 6 人，包含 1 名家庭管理員及最多 5 名其他成員。
+2. 每位成員使用自己的 Google 帳號，不共用帳號密碼。
+3. Google AI Pro 的部分 AI 功能可供家庭成員共享，但並非所有訂閱權益都能共享。
+4. Google Flow、Google Antigravity 等部分產品的使用額度可能由整個家庭組共同使用，並非每個人都有獨立額度。
+5. Google 可能調整 AI 模型、功能、額度及地區開放範圍，實際權益以官方政策及帳號顯示為準。
+6. 家庭組成員可能看到其他成員的姓名、頭像及電子郵件地址，但不會因加入家庭組而自動取得其他成員私人檔案的存取權限。
+7. 不得私下轉讓家庭組席位、轉發邀請連結或將帳號提供給第三人使用。
+8. 不得要求其他成員提供 Google 密碼、驗證碼或付款帳戶資訊。
+
+
+
+========================================
+2. 简体中文 (Simplified Chinese)
+========================================
+
+📌简介：
+
+本方案介绍 Google 家庭组共享 Google AI Pro（Gemini）的完整拼车流程，涵盖家庭组建立、成员邀请、付款方式、费用分摊、每月续费、成员退出、临时补位及突发情况处理。
+
+由一名家庭管理员统一购买和管理订阅，其他成员使用自己的 Google 账号加入，共同分摊订阅费用。最多支持 6 人（包含家庭管理员），让每位成员都能使用符合共享条件的 AI 订阅权益。
+
+本方案采用月度预付、公开账单、按实际人数分摊的方式，确保费用透明、权责清晰，避免后续发生付款和退出争议。
+
+----------------------------------------
+
+▶核心操作步骤 (Google AI Pro 家庭组共享)：
+
+1. **确认加入资格：**
+   确认所有成员使用个人 Google 账号，并符合 Google 家庭组的年龄、国家/地区及家庭组切换限制。家庭管理员必须达到所在地法定成年年龄。
+
+2. **确认付款地区：**
+   所有成员应确认 Google Play 国家/地区及 Google 付款资料符合自己的实际居住和付款情况，且与家庭管理员符合 Google 的地区要求。如确实搬迁至其他国家/地区，应按照 Google 官方流程建立新的付款资料，不得使用虚构地址或不实账单资料。
+
+3. **购买 Google AI Pro：**
+   由家庭管理员使用自己的 Google 账号购买 Google AI Pro，并确认订阅成功及实际扣款金额。
+
+4. **建立家庭组：**
+   家庭管理员进入 Google 家庭组管理页面，建立家庭组并开启符合条件的家庭共享功能。
+
+5. **邀请家庭成员：**
+   管理员收取成员的 Google 账号邮箱，确认资格及首期费用到账后，发送正式家庭组邀请。
+
+6. **接受邀请并确认权益：**
+   成员使用自己的 Google 账号接受邀请，加入后自行确认 Gemini 及其他可共享权益是否正常显示。
+
+7. **每月付款及续费：**
+   管理员公布 Google 实际账单，成员按照当期参与人数均摊费用。每期提前收款，管理员统一向 Google 付款。
+
+----------------------------------------
+
+▶费用分摊及付款规则：
+
+1. **谁负责付款：**
+   由家庭管理员使用自己的付款方式直接向 Google 支付订阅费用。
+
+2. **如何分摊：**
+   Google 实际账单总额 ÷ 当期参与分摊总人数 = 每人应付金额。
+
+3. **管理员是否付费：**
+   管理员同样占用一个名额，必须与其他成员共同分摊费用。
+
+4. **付款时间：**
+   - D-7：管理员公布下一期账单及续费日期。
+   - D-5：成员确认是否继续参与。
+   - D-3：完成下一期费用支付。
+   - D-1：管理员核对收款。
+   - D 日：Google 自动续费。
+
+5. **付款逾期：**
+   逾期后先提醒一次，并提供最多 24 小时的宽限时间。仍未付款者，可在下一期开始前移出家庭组。
+
+6. **价格调整：**
+   Google 如调整订阅价格，管理员必须提前通知所有成员，重新计算分摊费用。不同意新价格的成员可以选择退出。
+
+----------------------------------------
+
+▶退出及临时补位规则：
+
+1. **正常退出：**
+   成员应至少提前 5 天通知管理员，当期已支付费用原则上不退还，下一期停止收费。
+
+2. **已续费后退出：**
+   当期已开始的订阅原则上不退款。如有新成员成功补位，可按照剩余服务天数结算退款。
+
+3. **临时补人：**
+   出现空位后，管理员可以招募新成员。新成员必须先确认加入资格、接受本方案并完成付款，才可以加入。
+
+4. **中途补位：**
+   新成员需要按照剩余天数支付费用，计算方式为：
+   当期人均月费 × 剩余天数 ÷ 当期总天数。
+
+5. **原成员退款：**
+   新成员付款成功后，原成员可以按照新成员实际支付的未使用期间费用获得相应退款。同一席位不得重复收费。
+
+6. **管理员停止订阅：**
+   管理员应尽可能提前 30 天通知所有成员，停止收取下一期费用，并结算尚未提供服务的预付款。
+
+7. **管理员无法继续管理：**
+   家庭管理员不能像普通成员一样直接退出家庭组，因此必须提前安排订阅终止及家庭组后续处理，不得擅自将管理责任转嫁给其他成员。
+
+----------------------------------------
+
+▶权益及使用注意事项：
+
+1. 家庭组最多 6 人，包含 1 名家庭管理员及最多 5 名其他成员。
+2. 每位成员使用自己的 Google 账号，不共用账号密码。
+3. Google AI Pro 的部分 AI 功能可供家庭成员共享，但并非所有订阅权益都能共享。
+4. Google Flow、Google Antigravity 等部分产品的使用额度可能由整个家庭组共同使用，并非每个人都有独立额度。
+5. Google 可能调整 AI 模型、功能、额度及地区开放范围，实际权益以官方政策及账号显示为准。
+6. 家庭组成员可能看到其他成员的姓名、头像和电子邮件地址，但不会因为加入家庭组而自动取得其他成员私人文件的访问权限。
+7. 不得私下转让家庭组席位、转发邀请链接或将账号提供给第三人使用。
+8. 不得要求其他成员提供 Google 密码、验证码或付款账户信息。
+
+========================================
+3. English
+========================================
+
+📌Description:
+
+This guide explains the complete process of sharing a Google AI Pro (Gemini) subscription through a Google Family Group. It covers family group setup, member invitations, payment arrangements, cost sharing, monthly renewals, membership cancellations, replacement members, and unexpected situations.
+
+One family manager purchases and manages the subscription, while other members join using their own Google Accounts and share the subscription cost. A Google Family Group supports up to 6 people, including the family manager, subject to Google's eligibility requirements.
+
+This plan uses monthly advance payments, transparent billing, and equal cost sharing based on the actual number of participating members. Its goal is to ensure clear responsibilities and prevent payment or withdrawal disputes.
+
+
+----------------------------------------
+
+▶Core Setup Steps (Google AI Pro Family Sharing):
+
+1. **Check Membership Eligibility:**
+   Make sure every participant uses a personal Google Account and meets Google's age, country/region, and family-group switching requirements. The family manager must meet the legal age of majority in their country or region.
+
+2. **Verify Payment Country/Region:**
+   Each member should verify that their Google Play country/region and Google Payments information accurately reflect their actual residence and payment details, and meet Google's regional requirements for joining the family group. If a member has genuinely moved to another country, they should follow Google's official process to create a new payments profile. Do not use fabricated addresses or false billing information.
+
+3. **Purchase Google AI Pro:**
+   The family manager purchases Google AI Pro using their own Google Account and confirms that the subscription is active and the actual charge amount is correct.
+
+4. **Create a Family Group:**
+   The family manager opens the Google Family Group management page, creates a family group, and enables the applicable family-sharing features.
+
+5. **Invite Family Members:**
+   The manager collects each participant's Google Account email address, verifies eligibility and receives the first payment, then sends the official family invitation.
+
+6. **Accept Invitations and Verify Benefits:**
+   Members accept the invitations using their own Google Accounts. After joining, each member should check whether Gemini and other eligible shared benefits are available.
+
+7. **Monthly Payments and Renewals:**
+   The manager shares the actual Google subscription bill. Members split the cost according to the number of active participants. Payments are collected in advance, and the manager pays Google centrally.
+
+----------------------------------------
+
+▶Cost Sharing and Payment Rules:
+
+1. **Who Pays Google?**
+   The family manager uses their own payment method to pay Google directly for the subscription.
+
+2. **How Is the Cost Split?**
+   Actual Google subscription bill ÷ Total number of participating members = Each member's share.
+
+3. **Does the Manager Pay?**
+   Yes. The family manager occupies one membership slot and shares the cost equally with the other participating members.
+
+4. **Payment Schedule:**
+   - D-7: The manager announces the next billing amount and renewal date.
+   - D-5: Members confirm whether they will continue.
+   - D-3: Members complete payment for the next billing period.
+   - D-1: The manager checks and reconciles all payments.
+   - D: Google automatically renews the subscription.
+
+5. **Late Payments:**
+   The manager sends one reminder and allows a grace period of up to 24 hours. Members who still fail to pay may be removed before the next billing period begins.
+
+6. **Price Changes:**
+   If Google changes the subscription price, the manager must notify all members in advance and recalculate the shared cost. Members who do not accept the new price may choose to leave.
+
+----------------------------------------
+
+▶Withdrawal and Replacement Rules:
+
+1. **Regular Withdrawal:**
+   Members should notify the manager at least 5 days before the next renewal date. Payments for the current active period are generally non-refundable, and no further payments will be collected for the next period.
+
+2. **Withdrawal After Renewal:**
+   Once a new billing period has started, payments are generally non-refundable. If a replacement member successfully fills the vacant slot, a refund may be calculated based on the remaining service days.
+
+3. **Temporary Replacement:**
+   When a slot becomes available, the manager may recruit a replacement member. The new member must verify eligibility, accept these terms, and complete payment before joining.
+
+4. **Mid-Cycle Replacement:**
+   A replacement member pays only for the remaining days of the current billing period. The calculation is:
+   Current monthly per-member share × Remaining days ÷ Total days in the billing period.
+
+5. **Refund for the Previous Member:**
+   Once the replacement member's payment is confirmed, the previous member may receive a corresponding refund for the unused period based on the replacement payment. The same membership slot must never be charged twice.
+
+6. **Manager Cancels the Subscription:**
+   The manager should notify all members at least 30 days in advance whenever possible, stop collecting payments for the next period, and settle all advance payments for services that will no longer be provided.
+
+7. **Manager Can No Longer Continue:**
+   A family manager cannot simply leave a family group in the same way as an ordinary member. The manager must arrange the subscription termination and subsequent family-group handling in advance, and must not transfer management responsibilities to another member without agreement.
+
+----------------------------------------
+
+▶Shared Benefits and Important Notes:
+
+1. A Google Family Group supports up to 6 people, including 1 family manager and up to 5 additional members.
+2. Every participant must use their own Google Account. Account passwords must never be shared.
+3. Some Google AI Pro benefits can be shared with family members, but not every subscription benefit is shareable.
+4. Usage limits for certain products, including Google Flow and Google Antigravity, may be shared across the entire family group rather than allocated separately to each member.
+5. Google may change AI models, features, usage limits, and regional availability. Actual benefits are subject to Google's current policies and each member's account.
+6. Family members may see one another's names, profile photos, and email addresses. However, joining a family group does not automatically grant access to another member's private files.
+7. Members must not privately transfer membership slots, forward invitations to unauthorized users, or allow third parties to use their accounts.
+8. No member should request another person's Google password, verification codes, or payment account information.
+
+----------------------------------------

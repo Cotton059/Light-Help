@@ -1,0 +1,133 @@
+========================================
+1. 繁體中文 (Traditional Chinese)
+========================================
+
+📌簡介：
+本期教學帶大家解決 Google One 與 Gemini AI Pro 家庭組共享時的「跨區無法加入」難題。透過清理舊有付款資料並重設目標國家/地區的法定帳單地址，讓成員帳號與主帳號完美對齊付款地區，輕鬆完成 6 人家庭組拼車與權益共享。
+----------------------------------------
+
+▶教學影片網址：
+Youtube:
+（待補充）
+bilibili:
+（待補充）
+
+----------------------------------------
+
+▶核心操作步驟 (修改法定付款地區)：
+1. 保險起見，先在 Google 付款中心刪除之前所有已經添加的舊地址。
+2. 使用身份地址生成器取得目標國家/地區的有效地址，新增地址並綁定信用卡（帳單地址需填寫目標地區）。
+3. 添加完成後，系統即可更新法定支付地區，滿足加入家庭組的地區條件。
+4. 主帳號建立家庭組後按頁面提示發送邀請，成員點擊確認即可加入共享。
+
+----------------------------------------
+
+⬇️Google 付款中心地址管理 (刪除舊地址、新增目標地區地址與綁定帳單)
+https://myaccount.google.com/addressbook?utm_source=payments-center&utm_medium=addresses
+
+⬇️身份地址生成器 (快速生成各國合規帳單地址與郵遞區號)
+https://www.meiguodizhi.com/
+
+⬇️Google One 家庭組管理頁面 (建立家庭組、發送成員邀請或退出群組)
+https://myaccount.google.com/family/details
+
+⬇️Google 官方家庭組規則說明 (查看成員資格、地區限制與共享條款)
+https://support.google.com/families/answer/6317858?hl=zh-CN
+
+----------------------------------------
+
+💬交流與拼車社群 (歡迎在評論區留言，或加入 Telegram 群組尋找隊友拼車)
+https://lh.103386.xyz/Group
+
+💡如果您對其他教學感興趣，可一鍵打包所有已更新的教學資料。
+https://mypikpak.com/s/VP3FbOWSetF32396Hp3UFv6Eo2
+
+
+========================================
+2. 简体中文 (Simplified Chinese)
+========================================
+
+📌简介：
+本期教学带大家解决 Google One 与 Gemini AI Pro 家庭组共享时的“跨区无法加入”难题。通过清理旧有付款资料并重设目标国家/地区的法定账单地址，让成员账号与主账号完美对齐付款地区，轻松完成 6 人家庭组拼车与权益共享。
+----------------------------------------
+
+▶教学视频网址：
+Youtube:
+（待补充）
+bilibili:
+（待补充）
+
+----------------------------------------
+
+▶核心操作步骤 (修改法定付款地区)：
+1. 保险起见，先在 Google 付款中心删除之前所有已经添加的旧地址。
+2. 使用身份地址生成器获取目标国家/地区的有效地址，新增地址并绑定信用卡（账单地址需填写目标地区）。
+3. 添加完成后，系统即可更新法定支付地区，满足加入家庭组的地区条件。
+4. 主账号建立家庭组后按页面提示发送邀请，成员点击确认即可加入共享。
+
+----------------------------------------
+
+⬇️Google 付款中心地址管理 (删除旧地址、新增目标地区地址与绑定账单)
+https://myaccount.google.com/addressbook?utm_source=payments-center&utm_medium=addresses
+
+⬇️身份地址生成器 (快速生成各国合规账单地址与邮政编码)
+https://www.meiguodizhi.com/
+
+⬇️Google One 家庭组管理页面 (建立家庭组、发送成员邀请或退出群组)
+https://myaccount.google.com/family/details
+
+⬇️Google 官方家庭组规则说明 (查看成员资格、地区限制与共享条款)
+https://support.google.com/families/answer/6317858?hl=zh-CN
+
+----------------------------------------
+
+💬交流与拼车社群 (欢迎在评论区留言，或加入 Telegram 群组寻找队友拼车)
+https://lh.103386.xyz/Group
+
+💡如果您对其他教学感兴趣，可一键打包所有已更新的教学资料。
+https://mypikpak.com/s/VP3FbOWSetF32396Hp3UFv6Eo2
+
+
+========================================
+3. 英文 (English)
+========================================
+
+📌Description:
+In this tutorial, I show you how to resolve country/region mismatch errors when joining a Google One or Gemini AI Pro family group. By clearing outdated address profiles and configuring a matching billing region, you can smoothly align member accounts with the family manager and share your subscription across up to 6 members.
+----------------------------------------
+
+▶Tutorial Video:
+Youtube:
+(TBD)
+bilibili:
+(TBD)
+
+----------------------------------------
+
+▶Step-by-Step Guide (Aligning Payment Country/Region):
+1. For safety, delete all previously saved addresses in your Google Payments Center.
+2. Generate a valid address for your target region, add it as a new address, and bind a credit card using that matching billing address.
+3. Once saved, your legal payment region updates automatically, meeting the regional requirement to join the family group.
+4. The family manager creates the group and sends invites following the on-screen prompts; members simply accept to start sharing.
+
+----------------------------------------
+
+⬇️Google Payments Center Address Book (Remove Old Addresses & Set Target Billing Region)
+https://myaccount.google.com/addressbook?utm_source=payments-center&utm_medium=addresses
+
+⬇️Identity & Address Generator (Generate Valid Billing Addresses & Zip Codes)
+https://www.meiguodizhi.com/
+
+⬇️Google Family Group Management (Create Group, Invite Members, or Leave Family)
+https://myaccount.google.com/family/details
+
+⬇️Google Official Family Group Rules (Eligibility, Country Requirements & Sharing Terms)
+https://support.google.com/families/answer/6317858?hl=zh-CN
+
+----------------------------------------
+
+💬Community & Group Sharing (Leave a comment or join our Telegram group to find teammates)
+https://lh.103386.xyz/Group
+
+💡If you are interested in other tutorials, you can download all updated tutorial materials with a single click.
+https://mypikpak.com/s/VP3FbOWSetF32396Hp3UFv6Eo2

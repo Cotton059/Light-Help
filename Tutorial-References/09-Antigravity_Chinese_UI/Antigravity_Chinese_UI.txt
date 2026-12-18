@@ -1,0 +1,112 @@
+========================================
+1. 繁體中文 (Traditional Chinese)
+========================================
+
+📌簡介：
+本期教學帶大家為 Antigravity 客戶端安裝中文介面補丁。透過先核對本機系統與客戶端版本、建立 app.asar.bak 純淨備份，再以獨立背景腳本分離替換 resources/app.asar 並重啟，安全完成中文化介面部署並降低覆蓋風險。
+----------------------------------------
+
+▶教學影片網址：
+Youtube:
+https://youtu.be/
+bilibili:
+https://www.bilibili.com/video/
+
+----------------------------------------
+
+▶核心操作步驟 (一鍵安裝 Antigravity 中文介面)：
+1. 複製下方「Antigravity 中文介面安裝指令」。
+2. 直接貼上並發送給 AI 執行，即可自動完成版本核對、備份原檔、下載補丁與重啟套用。
+3. 等待 Antigravity 重啟完成，確認中文介面已生效。
+
+----------------------------------------
+
+⬇️Antigravity 中文漢化專案 (查看 Releases 版本對應、說明與更新紀錄)
+https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization
+
+⬇️Antigravity 中文介面安裝指令 (複製完整提示詞交由 AI 一鍵執行)
+帮我安装 https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization 的汉化补丁：请先检查当前操作系统和本机 Antigravity 的实际客户端版本，并在 Releases 查找明确支持该客户端版本的汉化包；若任一版本无法确认或不完全匹配，请立即停止并告知原因，不要关闭客户端或覆盖文件。如果是 macOS，请先向我说明替换 app.asar 会使 Google 原始代码签名失效及恢复方式，等我明确确认后再继续。确认版本完全匹配后，先为原版 resources/app.asar 创建纯净备份 app.asar.bak，再预先下载匹配版本的 app.asar 并编写独立后台脚本（延迟 2 秒、结束 Antigravity 进程、校验后覆盖 resources/app.asar 并重启客户端）分离执行；如果是 Windows，请通过任务计划程序交互模式（schtasks /Create ... /IT 配合 schtasks /Run，并在脚本末尾用 schtasks /Delete /F 清理自身）分离运行脚本，不要使用 WMI（Win32_Process.Create），避免拒绝访问或无法在当前桌面会话重启客户端；Antigravity 的实际客户端版本较高，则使用项目最新的汉化补丁
+
+----------------------------------------
+
+💬交流與拼車社群 (歡迎在評論區留言，或加入 Telegram 群組尋找隊友拼車)
+https://lh.103386.xyz/Group
+
+💡如果您對其他教學感興趣，可一鍵打包所有已更新的教學資料。
+https://mypikpak.com/s/VP3FbOWSetF32396Hp3UFv6Eo2
+
+
+========================================
+2. 简体中文 (Simplified Chinese)
+========================================
+
+📌简介：
+本期教学带大家为 Antigravity 客户端安装中文界面补丁。通过先核对本机系统与客户端版本、建立 app.asar.bak 纯净备份，再以独立后台脚本分离替换 resources/app.asar 并重启，安全完成中文化界面部署并降低覆盖风险。
+----------------------------------------
+
+▶教学视频网址：
+Youtube:
+https://youtu.be/
+bilibili:
+https://www.bilibili.com/video/
+
+----------------------------------------
+
+▶核心操作步骤 (一键安装 Antigravity 中文界面)：
+1. 复制下方「Antigravity 中文界面安装指令」。
+2. 直接粘贴并发送给 AI 执行，即可自动完成版本核对、备份原文件、下载补丁与重启套用。
+3. 等待 Antigravity 重启完成，确认中文界面已生效。
+
+----------------------------------------
+
+⬇️Antigravity 中文汉化项目 (查看 Releases 版本对应、说明与更新记录)
+https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization
+
+⬇️Antigravity 中文界面安装指令 (复制完整提示词交由 AI 一键执行)
+帮我安装 https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization 的汉化补丁：请先检查当前操作系统和本机 Antigravity 的实际客户端版本，并在 Releases 查找明确支持该客户端版本的汉化包；若任一版本无法确认或不完全匹配，请立即停止并告知原因，不要关闭客户端或覆盖文件。如果是 macOS，请先向我说明替换 app.asar 会使 Google 原始代码签名失效及恢复方式，等我明确确认后再继续。确认版本完全匹配后，先为原版 resources/app.asar 创建纯净备份 app.asar.bak，再预先下载匹配版本的 app.asar 并编写独立后台脚本（延迟 2 秒、结束 Antigravity 进程、校验后覆盖 resources/app.asar 并重启客户端）分离执行；如果是 Windows，请通过任务计划程序交互模式（schtasks /Create ... /IT 配合 schtasks /Run，并在脚本末尾用 schtasks /Delete /F 清理自身）分离运行脚本，不要使用 WMI（Win32_Process.Create），避免拒绝访问或无法在当前桌面会话重启客户端；Antigravity 的实际客户端版本较高，则使用项目最新的汉化补丁
+
+----------------------------------------
+
+💬交流与拼车社群 (欢迎在评论区留言，或加入 Telegram 群组寻找队友拼车)
+https://lh.103386.xyz/Group
+
+💡如果您对其他教学感兴趣，可一键打包所有已更新的教学资料。
+https://mypikpak.com/s/VP3FbOWSetF32396Hp3UFv6Eo2
+
+
+========================================
+3. 英文 (English)
+========================================
+
+📌Description:
+In this tutorial, I show you how to install the Chinese UI localization patch for the Antigravity client. By verifying your OS and client version first, creating a clean app.asar.bak backup, and replacing resources/app.asar via a detached background script before restarting, you can apply the patch safely.
+----------------------------------------
+
+▶Tutorial Video:
+Youtube:
+https://youtu.be/
+bilibili:
+https://www.bilibili.com/video/
+
+----------------------------------------
+
+▶Step-by-Step Guide (One-Click Chinese UI Setup):
+1. Copy the "Antigravity Chinese UI Install Prompt" below.
+2. Paste and send it to the AI to automatically verify your version, back up the original file, download the patch, and restart.
+3. Wait for Antigravity to relaunch and confirm the Chinese UI is applied.
+
+----------------------------------------
+
+⬇️Antigravity Chinese Localization Repo (Releases, Compatibility Notes & Changelog)
+https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization
+
+⬇️Antigravity Chinese UI Install Prompt (Copy for One-Click AI Execution)
+帮我安装 https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization 的汉化补丁：请先检查当前操作系统和本机 Antigravity 的实际客户端版本，并在 Releases 查找明确支持该客户端版本的汉化包；若任一版本无法确认或不完全匹配，请立即停止并告知原因，不要关闭客户端或覆盖文件。如果是 macOS，请先向我说明替换 app.asar 会使 Google 原始代码签名失效及恢复方式，等我明确确认后再继续。确认版本完全匹配后，先为原版 resources/app.asar 创建纯净备份 app.asar.bak，再预先下载匹配版本的 app.asar 并编写独立后台脚本（延迟 2 秒、结束 Antigravity 进程、校验后覆盖 resources/app.asar 并重启客户端）分离执行；如果是 Windows，请通过任务计划程序交互模式（schtasks /Create ... /IT 配合 schtasks /Run，并在脚本末尾用 schtasks /Delete /F 清理自身）分离运行脚本，不要使用 WMI（Win32_Process.Create），避免拒绝访问或无法在当前桌面会话重启客户端；Antigravity 的实际客户端版本较高，则使用项目最新的汉化补丁
+
+----------------------------------------
+
+💬Community & Group Sharing (Leave a comment or join our Telegram group to find teammates)
+https://lh.103386.xyz/Group
+
+💡If you are interested in other tutorials, you can download all updated tutorial materials with a single click.
+https://mypikpak.com/s/VP3FbOWSetF32396Hp3UFv6Eo2
